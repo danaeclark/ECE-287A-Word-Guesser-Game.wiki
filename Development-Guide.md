@@ -31,14 +31,15 @@ For an in-depth description, click
 ## Design
 The basic idea of this game is a loop of "Guess -> Check -> Display." This loop is shown in the following state diagram, starting with `START`.
 
-[insert state diagram]
+![Screen Shot 2022-12-08 at 4 11 09 PM](https://user-images.githubusercontent.com/119754771/206568352-47a8ae79-6698-4c02-b186-e0d70c05a60a.png)
+
 
 The word guessing game is controlled from the finite state machine in the word_guesser module (diagram above). The module allows the user to enter nine guesses for each level. If the user guesses all of the letters in the word in 9 guesses or less, the user advances to the next level. The word_guesser module shows the correct guess locations and the current level on the seven segment displays. The word_guesser module calls a display module that shows correct letters on a VGA monitor. The display module includes a state machine that initially draws 5 lines on the screen to represent the location of the letters of the word. As the user enters correct guesses, the display module draws the letters above the lines. The display module uses a vga_adapter module that refreshes the VGA monitor 60 times per second. The vga_adapter also maintains the color of each pixel on the screen.
 
 ## State Objectives
-`START`: Start of the Finite state machine and the game. In this state, the game has either not started yet, the player made it to the next level, or the player ran out of guesses and had to start over again. Once the input is received, the next state will be `LETTER CHECK`. //Going to the `START` state also wipes the display and restarts the count of your guesses. 
+**`START`**: Start of the Finite state machine and the game. In this state, the game has either not started yet, the player made it to the next level, or the player ran out of guesses and had to start over again. Once the input is received, the next state will be `LETTER CHECK`. //Going to the `START` state also wipes the display and restarts the count of your guesses. 
 
-`LETTER_CHECK`: Checks the guess and waits for the next. It will stay in this state until it is given an input. If the guess is correct it will go to the `DISPLAY_LOC` state. If it's wrong, it will go to the `INDEX_GUESS` state. 
+**`LETTER_CHECK`**: Checks the guess and waits for the next. It will stay in this state until it is given an input. If the guess is correct it will go to the `DISPLAY_LOC` state. If it's wrong, it will go to the `INDEX_GUESS` state. 
 
 **`INDEX_GUESSES`**: Adds to the counter of the guesses. It then sends the machine to `CHECK_FAIL`.
 
