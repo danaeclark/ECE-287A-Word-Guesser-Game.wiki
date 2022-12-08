@@ -14,7 +14,16 @@ Wordle: A game where the player inputs a valid 5-letter word. Tiles will flip di
 
 Hangman: A game where a player is given a certain amount of tries to guess a word using letters. Each incorrect guess adds a body part of a hanging person. If the word is not discovered by the time the full body is drawn (amount of guesses have been used), then the player loses.
 
-For this project, we have followed similar rules to Hangman, but a display more like Wordle.  
+For this project, we have followed similar rules to Hangman, but a display more like Wordle. 
+ 
+### Finite State Machines
+A finite state machine can be thought of as a "machine" that has a very specific set of instructions on what it is to do. When it completes one task it will go on to the next task or state until it gets to a stop state or we tell it to stop. With this basic understanding, we can make finite-state machines do exactly what we want them to do at any given time. 
+
+### Combinational Logic
+Combinational logic or logic gates help the computer decide what it needs to do next. This would things like if-else statements. If else statements tell the computer to do this action if a particular statement is true and if it is not to do another. 
+
+### Arithmetic Statements 
+These are things such as adding, subtracting, and modulus. 
 
 ### How does the VGA controller module work and how do you use it?
 For an in-depth description, click 
