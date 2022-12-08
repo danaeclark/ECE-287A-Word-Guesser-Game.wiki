@@ -26,7 +26,7 @@ The basic idea of this game is a loop of "Guess -> Check -> Display." This loop 
 
 The word guessing game is controlled from the finite state machine in the word_guesser module (diagram above). The module allows the user to enter nine guesses for each level. If the user guesses all of the letters in the word in 9 guesses or less, the user advances to the next level. The word_guesser module shows the correct guess locations and the current level on the seven segment displays. The word_guesser module calls a display module that shows correct letters on a VGA monitor. The display module includes a state machine that initially draws 5 lines on the screen to represent the location of the letters of the word. As the user enters correct guesses, the display module draws the letters above the lines. The display module uses a vga_adapter module that refreshes the VGA monitor 60 times per second. The vga_adapter also maintains the color of each pixel on the screen.
 
-## State Objective
+## State Objectives
 **START**: This is the start of the Finite state machine and the game. If the FSM is in this state then either the game hasn't started, you made it to the next level, or you ran out of guesses and had to start over again. The FSM will stay in this state until you press the input button to input your first letter guess. Going to the **START** state also wipes the display and restarts the count of your guesses. 
 
 **LETTER_CHECK**: This is the state that both checks your guess and waits for your next. The FSM will stay in this state until you give it an input and press the input button. After this, if your guess is correct it will go to the **DISPLAY_LOC** state, if you're wrong, the FSM will go to the **INDEX_GUESS** state. 
