@@ -36,20 +36,20 @@ The basic idea of this game is a loop of "Guess -> Check -> Display." This loop 
 The word guessing game is controlled from the finite state machine in the word_guesser module (diagram above). The module allows the user to enter nine guesses for each level. If the user guesses all of the letters in the word in 9 guesses or less, the user advances to the next level. The word_guesser module shows the correct guess locations and the current level on the seven segment displays. The word_guesser module calls a display module that shows correct letters on a VGA monitor. The display module includes a state machine that initially draws 5 lines on the screen to represent the location of the letters of the word. As the user enters correct guesses, the display module draws the letters above the lines. The display module uses a vga_adapter module that refreshes the VGA monitor 60 times per second. The vga_adapter also maintains the color of each pixel on the screen.
 
 ## State Objectives
-**START**: This is the start of the Finite state machine and the game. If the FSM is in this state then either the game hasn't started, you made it to the next level, or you ran out of guesses and had to start over again. The FSM will stay in this state until you press the input button to input your first letter guess. Going to the **START** state also wipes the display and restarts the count of your guesses. 
+`START`: This is the start of the Finite state machine and the game. If the FSM is in this state then either the game hasn't started, you made it to the next level, or you ran out of guesses and had to start over again. The FSM will stay in this state until you press the input button to input your first letter guess. Going to the `START` state also wipes the display and restarts the count of your guesses. 
 
-**LETTER_CHECK**: This is the state that both checks your guess and waits for your next. The FSM will stay in this state until you give it an input and press the input button. After this, if your guess is correct it will go to the **DISPLAY_LOC** state, if you're wrong, the FSM will go to the **INDEX_GUESS** state. 
+`LETTER_CHECK`: This is the state that both checks your guess and waits for your next. The FSM will stay in this state until you give it an input and press the input button. After this, if your guess is correct it will go to the `DISPLAY_LOC` state, if you're wrong, the FSM will go to the `INDEX_GUESS` state. 
 
-**INDEX_GUESSES**: This state adds 1 to the counter of your guesses. It then sends the machine to **CHECK_FAIL**.
+`INDEX_GUESSES`: This state adds 1 to the counter of your guesses. It then sends the machine to `CHECK_FAIL`.
 
-**CHECK_FAIL**: This state is used to see if you have run out of guesses or not. If you have then it will send you back to start so you can start over. If you haven't then it will go to **LETTER_CHECK** to get your next input. 
+`CHECK_FAIL`: This state is used to see if you have run out of guesses or not. If you have then it will send you back to start so you can start over. If you haven't then it will go to `LETTER_CHECK` to get your next input. 
 
-**DISPLAY_LOC**: This state is used to lock the letter you got right into place and add a guess onto your counter. It then sends the machine to **CHECK_DONE**.
+`DISPLAY_LOC`: This state is used to lock the letter you got right into place and add a guess onto your counter. It then sends the machine to `CHECK_DONE`.
 
-**CHECK_DONE**: This state checks to see if you have guessed all the letters in the word or not. If you have then it'll go to **INDEX_LEVEL**. If not then it will go to **LETTER_CHECK** and await your next input. 
+`CHECK_DONE`: This state checks to see if you have guessed all the letters in the word or not. If you have then it'll go to `INDEX_LEVEL`. If not then it will go to `LETTER_CHECK` and await your next input. 
 
-**INDEX_LEVEL**: This state takes you to the next level and then sends the machine to **CHECK_LEVEL**.
+`INDEX_LEVEL`: This state takes you to the next level and then sends the machine to `CHECK_LEVEL`.
 
-**CHECK_LEVEL**: This state checks what level you are on. If your level count exceeds 6 then the machine will go to **DONE**, if not, then the machine will go to **START** so you can start the next level. 
+`CHECK_LEVEL`: This state checks what level you are on. If your level count exceeds 6 then the machine will go to `DONE`, if not, then the machine will go to `START` so you can start the next level. 
 
-**DONE**:This is the final state. When the machine gets here the game is over!
+`DONE`:This is the final state. When the machine gets here the game is over!
