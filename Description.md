@@ -18,6 +18,8 @@ Some key ideas of this game were taken from [Wordle](https://www.nytimes.com/gam
     + Level and guess VGA display.
     + Alternative VGA display.
     + Pseudorandom words.
+    + Increasing the number of levels.
+    + Inputting the guesses through a key board.
 
 ## `Development Plans` 
 
