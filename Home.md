@@ -4,12 +4,12 @@
 
 # **Directory**
 
-## [A. Description](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Description)
+## [Description](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Description)
    - ### [Objective](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Description#objective-)
    - ### [Features](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Description#features)
    - ### [Development Plans](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Description#development-plans)
 
-## [B. Development Guide ](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Development-Guide)
+## [Development Guide ](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Development-Guide)
    - ### [Word Guessing Game on a FPGA Board](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Development-Guide#word-guessing-game-on-an-fpga-board) 
    - ### [What is This Project](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Development-Guide#what-is-this-project)
        >  ### [Issues](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Development-Guide#issues)
@@ -19,5 +19,4 @@
    - ### [Design](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Development-Guide#design)
    - ### [State Objectives](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Development-Guide#state-objective)
 
-
-***
+## [Results](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Results)
