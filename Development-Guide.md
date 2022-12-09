@@ -5,7 +5,9 @@ The purpose of this project was to run a word guessing game on an Altera DE2 boa
 The player guesses a 5-letter word in 9 tries, inputting a letter for each guess. The player can move on to the next level if they guess the word correctly. There are a total of 5 levels. 
 
 ### Issues
---- figure out once complete
+- Letters occasionally mess up. (combine with other letters or random pixels pop up) 
+- Occasionally the previous word doesn't clear. 
+- Occasionally makes you re-input letters for the words after completing the word. 
 
 ## Background Information
 ### What is Worlde/Hangman?
