@@ -20,6 +20,6 @@
    - ### [State Objectives](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Development-Guide#state-objective)
 
 ## [Results](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Results)
-   - ### Results
-   - ### Media
-   - ### Results
+   - ### [Results](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Results#results)
+   - ### [Media](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Results#media)
+   - ### [Conclusion](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Results#conclusion)
