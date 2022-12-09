@@ -16,6 +16,15 @@ The creation of the game Word Guessing Game was a success! The game runs fine th
 [Demonstration Of What the DE2-115 Looks like When Working](https://www.youtube.com/shorts/9bNVZkN9N1w)
 
 ### Pictures
+![Screen Shot 2022-12-09 at 3 17 38 PM](https://user-images.githubusercontent.com/119754771/206789442-65032dbe-afec-4902-a008-f5aa948e9884.png)
+
+![Screen Shot 2022-12-09 at 3 17 50 PM](https://user-images.githubusercontent.com/119754771/206789552-9c457e97-8cd6-44a2-bebf-7c681b570e92.png)
+
+![Uploading Screen Shot 2022-12-09 at 3.18.11 PM.png…]()
+
+![Screen Shot 2022-12-09 at 3 18 30 PM](https://user-images.githubusercontent.com/119754771/206789591-a398d406-63cc-4958-a596-b8490929e494.png)
+
+![Screen Shot 2022-12-09 at 3 18 38 PM](https://user-images.githubusercontent.com/119754771/206789623-05d725df-87fb-4998-9cd7-170e8fb2e51f.png)
 
 
 ## Conclusion
