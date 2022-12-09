@@ -22,4 +22,6 @@
 ## [Results](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Results)
    - ### [Results](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Results#results)
    - ### [Media](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Results#media)
+       >  ### [Videos](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Results#videos)
+       >  ### [Pictures](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Results#pictures)
    - ### [Conclusion](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/wiki/Results#conclusion)
