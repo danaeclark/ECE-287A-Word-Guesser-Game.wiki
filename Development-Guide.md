@@ -28,7 +28,7 @@ Combinational logic or logic gates help the computer decide what it needs to do 
 These are things such as adding, subtracting, and modulus. 
 
 ### How does the VGA controller module work and how do you use it?
-For an in-depth description, click 
+For an in-depth description, [click here.](https://www.youtube.com/watch?v=5exFKr-JJtg) 
 
 ## Design
 The basic idea of this game is a loop of "Guess -> Check -> Display." This loop is shown in the following state diagram, starting with `START`.
