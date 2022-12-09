@@ -20,7 +20,7 @@ The creation of the game Word Guessing Game was a success! The game runs fine th
 
 ![Screen Shot 2022-12-09 at 3 17 50 PM](https://user-images.githubusercontent.com/119754771/206789552-9c457e97-8cd6-44a2-bebf-7c681b570e92.png)
 
-![Uploading Screen Shot 2022-12-09 at 3.18.11 PM.png…]()
+![Screen Shot 2022-12-09 at 3 18 11 PM](https://user-images.githubusercontent.com/119754771/206789744-75e0fe55-5895-438f-be7f-f20e5a312907.png)
 
 ![Screen Shot 2022-12-09 at 3 18 30 PM](https://user-images.githubusercontent.com/119754771/206789591-a398d406-63cc-4958-a596-b8490929e494.png)
 
