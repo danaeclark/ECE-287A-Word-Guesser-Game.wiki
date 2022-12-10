@@ -1,5 +1,5 @@
 ## Results
-The creation of the game Word Guessing Game was a success! The game runs fine the majority of the time. There are occasional bugs, but none are game-breaking. The screen clearly displays what it's intended to and it looks great! Overall, the Word Guessing Game is complete. 
+The creation of the Word Guessing Game was a success! The screen clearly displays what it's intended to with a few bugs here and there, but overall it looks great! The Word Guessing Game is complete. 
 
 ## Media
 ### Videos
