@@ -19,7 +19,7 @@ Hangman: A game where a player is given a certain amount of tries to guess a wor
 For this project, we have followed similar rules to Hangman, but a display more like Wordle. 
  
 ### Finite State Machines
-A finite state machine can be thought of as a "machine" that has a very specific set of instructions on what has to happen. When it completes one state it will go on to the next state until it reaches an end state. With this basic understanding, we can make finite-state machines do exactly what we want them to at any given time. 
+A finite state machine can be thought of as a "machine" that has a very specific set of instructions on what has to happen. When it completes one state it will go on to the next state until it reaches an end state. With this basic understanding, we can make finite-state machines do exactly what we want them to at any given time. Click [here](http://people.ece.cornell.edu/land/courses/ece5760/LABS/s2013/lab1.html) to learn more about Finite State Machines through a laboratory. 
 
 ### Combinational Logic
 Combinational logic or logic gates are implemented by boolean logic. If-else statements are used often with this logic. (If-else statements tell the computer to do this action if a particular statement is true and if it is not to do another.) 
@@ -28,7 +28,8 @@ Combinational logic or logic gates are implemented by boolean logic. If-else sta
 Adding, subtracting, and modulus. 
 
 ### How does the VGA controller module work and how do you use it?
-For an in-depth description, [click here.](https://www.youtube.com/watch?v=5exFKr-JJtg) 
+For an in-depth description, [click here](https://www.youtube.com/watch?v=5exFKr-JJtg),
+[or here](http://people.ece.cornell.edu/land/courses/ece5760/DE2/indexVGA.html)!
 
 ## Design
 The basic idea of this game is a loop of "Guess -> Check -> Display." This loop is shown in the following state diagram, starting with `START`.
