@@ -64,7 +64,7 @@ The Word Guessing game is controlled by the finite state machine in the word_gue
 provided the VGA modules we used and explained how to operate them. To find the VGA modules click [here](https://github.com/danaeclark/ECE-287A-Word-Guesser-Game/tree/main/Verilog/VGA). To find Claire's Github account, click [here](https://github.com/clairehopfensperger)!
 
 **Naoki Mizuno**
-provided great sources on finite state machines and the VGA. We used his sources in our 'Finite State Machines', and 'How does the VGA controller module work and how do you use it?' sections of our report. To find the sources and Naoki's Github account, click [here](https://github.com/NigoroJr/fpga_tetris)!
+provided great sources on finite state machines and the VGA. We used his sources in our 'Finite State Machines', and 'How does the VGA controller module work and how do you use it?' sections of our wiki. To find the sources and Naoki's Github account, click [here](https://github.com/NigoroJr/fpga_tetris)!
 
 **Wordle**
 game-play instructions are found [here](https://www.nytimes.com/games/wordle/index.html). It is referenced in the objective section of the wiki.
