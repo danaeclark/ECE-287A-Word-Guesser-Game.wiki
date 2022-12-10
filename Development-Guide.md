@@ -70,4 +70,4 @@ provided great sources on finite state machines and the VGA. We used his sources
 game-play instructions are found [here](https://www.nytimes.com/games/wordle/index.html).
 
 **Hangman**
-game-play instructions are found 
+game-play instructions are found [here](https://www.hangmanwords.com/how-to).
