@@ -67,7 +67,7 @@ provided the VGA modules we used and explained how to operate them. To find the 
 provided great sources on finite state machines and the VGA. We used his sources in our 'Finite State Machines', and 'How does the VGA controller module work and how do you use it?' sections. To find the sources and Naoki's Github account, click [here](https://github.com/NigoroJr/fpga_tetris)!
 
 **Wordle**
-game-play instructions are found [here](https://www.nytimes.com/games/wordle/index.html). It is referenced in the operations section of the wiki.
+game-play instructions are found [here](https://www.nytimes.com/games/wordle/index.html). It is referenced in the objective section of the wiki.
 
 **Hangman**
-game-play instructions are found [here](https://www.hangmanwords.com/how-to). It is referenced in the operations section of the wiki.
+game-play instructions are found [here](https://www.hangmanwords.com/how-to). It is referenced in the objective section of the wiki.
