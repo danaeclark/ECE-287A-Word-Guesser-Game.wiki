@@ -71,3 +71,6 @@ game-play instructions are found [here](https://www.nytimes.com/games/wordle/ind
 
 **Hangman**
 game-play instructions are found [here](https://www.hangmanwords.com/how-to). It is referenced in the objective section of the wiki.
+
+**VGA**
+informative video was created by ---. It can be found [here](https://www.youtube.com/watch?v=5exFKr-JJtg).
