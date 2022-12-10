@@ -56,3 +56,8 @@ The word guessing game is controlled from the finite state machine in the word_g
 **`CHECK_LEVEL`**: Will check what level you are on. If your level count exceeds 6 then the machine will go to `DONE`, if not, then the machine will go to `START` so you can start the next level. 
 
 **`DONE`**: This is the final state ending the game. When the machine gets here the game is over!
+
+## References 
+
+**Claire Hopfensperger**
+provided the VGA module we used and explained how to operate it. To find Claire's Github account, click [here](https://github.com/clairehopfensperger)!
