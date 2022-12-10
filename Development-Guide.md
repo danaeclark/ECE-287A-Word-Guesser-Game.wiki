@@ -60,4 +60,4 @@ The Word Guessing game is controlled by the finite state machine in the word_gue
 ## References 
 
 **Claire Hopfensperger**
-provided the VGA module we used and explained how to operate it. To find Claire's Github account, click [here](https://github.com/clairehopfensperger)!
+provided the VGA modules we used and explained how to operate them. To find Claire's Github account, click [here](https://github.com/clairehopfensperger)!
